@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 1. META TAGS: Define character encoding and mobile responsiveness -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hearth & Home | Cozy Living</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <!-- 3. SEMANTIC HEADER & NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+            <!-- Brand Link -->
+            <a href="#home" class="brand-logo">Hearth &amp; Home</a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#stories">Our Story</a></li>
+                <li><a href="#living">Cozy Living</a></li>
+                <li><a href="#contact">Visit Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 4. SEMANTIC MAIN CONTENT & HERO SECTION -->
+    <main>
+        <section id="home" class="hero">
+            <!-- Left Side: Heading, Paragraph, and Interactive Button -->
+            <div class="hero-content">
+                <h1>Warmth, Comfort &amp; Everyday Simplicity.</h1>
+                <p>
+                    Welcome to Hearth &amp; Home—a quiet corner dedicated to handcrafted decor, 
+                    soft textures, and timeless inspiration to make your living space feel truly yours.
+                </p>
+                <!-- Button that triggers a JavaScript interaction when clicked -->
+                <button id="welcomeBtn" class="btn-primary">Step Inside</button>
+            </div>
+
+            <!-- Right Side: Cozy Home Interior Image with Fallback -->
+            <div class="hero-image-container">
+                <img 
+                    src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" 
+                    alt="Warm and cozy living room with natural light and comfortable seating" 
+                    class="hero-image"
+                    onerror="this.onerror=null; this.src='https://placehold.co/600x420/E2D5C5/3D352E?text=Cozy+Hearth+%26+Home+Interior';"
+                >
+            </div>
+        </section>
+    </main>
+
+    <!-- 5. JAVASCRIPT INTERACTIVITY -->
+    
+
+    <script src="script.js"></script>
+
+</body>
+</html>
